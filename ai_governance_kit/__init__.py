@@ -31,7 +31,7 @@ from .model_card import ModelCard
 from .risk_register import Register, Risk, band_for
 from .yaml_min import YAMLError, load, load_file, loads
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "ALCOA_CHECKLIST",
